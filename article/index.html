@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Как не утонуть в тревоге и управлять своими страхами</title>
+    <!-- Забираем шрифты с Google Fonts -->
+    <!-- CDN лучше в большинстве случаев для шрифтов, чем хранение на сайте-->
+    <!-- Тем более для стандартных шрифтов вроде Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+            href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+    />
+    <!-- Подключаем стили -->
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Подключаем favicon -->
+    <!-- Я генерировал с помощью https://realfavicongenerator.net/ -->
+    <link rel="icon" type="image/png" href="../assets/favicons/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="../assets/favicons/favicon.svg" />
+    <link rel="shortcut icon" href="../assets/favicons/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="You Talk" />
+    <link rel="manifest" href="../assets/favicons/site.webmanifest" />
+  </head>
+  <body>
+    <!-- Скип-линк, для доступности https://doka.guide/a11y/skip-link/ -->
+    <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+    <header class="header">
+      <div class="header__inner container">
+        <a class="header__logo" href="../" aria-label="YouTalk — на главную">
+          <img
+            class="header__logo-img"
+            src="../assets/icons/logo.svg"
+            alt="YouTalk"
+            width="51"
+            height="36"
+          />
+        </a>
+
+        <input
+          class="header__toggle visually-hidden"
+          type="checkbox"
+          id="header-menu-toggle"
+          aria-controls="header-nav"
+        />
+        <label
+          class="header__burger"
+          for="header-menu-toggle"
+          aria-expanded="false"
+          aria-controls="header-nav"
+        >
+          <img
+            src="../assets/icons/burger.svg"
+            alt=""
+            width="40"
+            height="40"
+            aria-hidden="true"
+          />
+        </label>
+
+        <nav class="header__nav" id="header-nav" aria-label="Основная навигация">
+          <ul class="header__menu">
+            <li class="header__menu-item">
+              <a class="header__nav-link" href="#">О нас</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__nav-link" href="#">Тарифы</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__nav-link" href="#">Для бизнеса</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__nav-link" href="#">Психологам</a>
+            </li>
+            <li class="header__menu-item header__menu-item--cert">
+              <a class="header__nav-link" href="#">Сертификат</a>
+            </li>
+            <li class="header__menu-item header__menu-item--dropdown">
+              <a class="header__nav-link" href="#">
+                Материалы
+                <img
+                  class="header__chevron"
+                  src="../assets/icons/chevron-down.svg"
+                  alt=""
+                  width="16"
+                  height="16"
+                  aria-hidden="true"
+                />
+              </a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__nav-link" href="#">FAQ</a>
+            </li>
+          </ul>
+          <button class="header__cta" type="button">Подобрать психолога</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="article-page" id="main-content">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <ol class="breadcrumbs__list">
+            <li class="breadcrumbs__item">
+              <a class="breadcrumbs__link" href="#">Главная</a>
+            </li>
+            <li class="breadcrumbs__item" aria-hidden="true">
+              <img
+                class="breadcrumbs__icon"
+                src="../assets/icons/arrow-right.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </li>
+            <li class="breadcrumbs__item">
+              <a class="breadcrumbs__link" href="../">Блог</a>
+            </li>
+            <li class="breadcrumbs__item" aria-hidden="true">
+              <img
+                class="breadcrumbs__icon"
+                src="../assets/icons/arrow-right.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </li>
+            <li class="breadcrumbs__item">
+              <span class="breadcrumbs__current" aria-current="page"
+                >Как не утонуть в тревоге и управлять своими страхами</span
+              >
+            </li>
+          </ol>
+        </nav>
+
+        <div class="article-page__layout">
+          <article class="article">
+            <header class="article__header">
+              <h1 class="article__title">
+                Как не утонуть в тревоге и управлять своими страхами
+              </h1>
+              <p class="article__meta">
+                <span>Автор: Лиза Файнтух</span>
+                <span class="article__meta-sep" aria-hidden="true">·</span>
+                <time class="article__meta-date" datetime="2021-08-21">21.08.2021</time>
+              </p>
+            </header>
+
+            <section class="article__section" aria-labelledby="article-hero-title">
+              <h2 id="article-hero-title" class="visually-hidden">
+                Иллюстрация к статье
+              </h2>
+              <figure class="article__hero">
+                <img
+                  class="article__hero-img"
+                  src="assets/images/article-main.png"
+                  alt="Человек в воде"
+                  width="690"
+                  height="331"
+                />
+              </figure>
+            </section>
+
+            <nav class="article__toc" aria-labelledby="article-toc-title">
+              <h2 class="article__toc-title" id="article-toc-title">Содержание</h2>
+              <ol class="article__toc-list">
+                <li class="article__toc-item">
+                  <a class="article__toc-link" href="#section-1">
+                    <img
+                      class="article__toc-icon"
+                      src="assets/images/toc-marker.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      aria-hidden="true"
+                    />
+                    <span
+                      >Как понять, что отношения с мамой были дисфункциональными и
+                      привели к травме?</span
+                    >
+                  </a>
+                  <ol class="article__toc-list article__toc-list--nested">
+                    <li class="article__toc-item article__toc-item--nested">
+                      <a class="article__toc-link" href="#section-1">
+                        <img
+                          class="article__toc-icon"
+                          src="assets/images/toc-marker.svg"
+                          alt=""
+                          width="24"
+                          height="24"
+                          aria-hidden="true"
+                        />
+                        <span>Мама привет!</span>
+                      </a>
+                    </li>
+                    <li class="article__toc-item article__toc-item--nested article__toc-item--level-2">
+                      <a class="article__toc-link article__toc-link--text" href="#section-1"
+                        >Под под заголовок под заголовком</a
+                      >
+                    </li>
+                    <li class="article__toc-item article__toc-item--nested article__toc-item--level-3">
+                      <a class="article__toc-link article__toc-link--text" href="#section-1"
+                        >Под под под заголовок под заголовком</a
+                      >
+                    </li>
+                    <li class="article__toc-item article__toc-item--nested article__toc-item--level-4">
+                      <a class="article__toc-link article__toc-link--text" href="#section-1"
+                        >Под под под под заголовок под заголовком</a
+                      >
+                    </li>
+                  </ol>
+                </li>
+                <li class="article__toc-item">
+                  <a class="article__toc-link" href="#section-2">
+                    <img
+                      class="article__toc-icon"
+                      src="assets/images/toc-marker.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      aria-hidden="true"
+                    />
+                    <span>Ну вот опять заголовок который как «привет мама»</span>
+                  </a>
+                </li>
+                <li class="article__toc-item">
+                  <a class="article__toc-link" href="#section-3">
+                    <img
+                      class="article__toc-icon"
+                      src="assets/images/toc-marker.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      aria-hidden="true"
+                    />
+                    <span>Как понять, что вы страдаете от материнской травмы?</span>
+                  </a>
+                </li>
+              </ol>
+            </nav>
+
+            <div class="article__body">
+              <section class="article__section" id="section-intro">
+                <h2 class="article__subtitle">Заголовок h3</h2>
+                <div class="article__text">
+                  <p>
+                    Один из самых важных навыков, которые может дать работа с
+                    психотерапевтом — умение в разных ситуациях по-разному
+                    обходиться со своими эмоциями. Снять этот процесс с автопилота
+                    и перевести его в поле сознания.
+                  </p>
+                  <p>
+                    Давайте, к примеру, разберем тревогу. Можно разложить перед
+                    собой целую коллекцию доступных реакций и выбрать нужную:
+                  </p>
+                </div>
+              </section>
+
+              <section class="article__section" aria-labelledby="article-quote-title">
+                <h2 id="article-quote-title" class="visually-hidden">Цитата</h2>
+                <blockquote class="article__quote">
+                  <div class="article__quote-content">
+                    <img
+                      class="article__quote-mark"
+                      src="assets/images/quote-mark.svg"
+                      alt=""
+                      width="56"
+                      height="36"
+                      aria-hidden="true"
+                    />
+                    <p class="article__quote-text">
+                      Мы знаем, что нуждаться в помощи и поддержке в трудные
+                      периоды жизни абсолютно нормально для любого человека, и
+                      стремимся сделать психотерапию безопасной, удобной и
+                      доступной каждому
+                    </p>
+                  </div>
+                  <cite class="article__quote-author">Ана Крымская</cite>
+                </blockquote>
+              </section>
+
+              <section class="article__section" id="section-1">
+                <h2 class="article__subtitle">
+                  Что еще можно делать с тревогой?
+                </h2>
+                <ul class="article__list">
+                  <li class="article__list-item">
+                    <img
+                      class="article__list-icon"
+                      src="assets/images/list-marker.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      aria-hidden="true"
+                    />
+                    <p>
+                      Управлять ей через что-то внешнее: включать музыку,
+                      которая создает другое настроение, сесть за работу с
+                      цифрами, которая быстренько активизирует другие участки
+                      мозга, читать блоги, которые вас успокаивают и отвлекают.
+                    </p>
+                  </li>
+                  <li class="article__list-item">
+                    <img
+                      class="article__list-icon"
+                      src="assets/images/list-marker.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      aria-hidden="true"
+                    />
+                    <p>
+                      А еще порой можно разрешить себе тревогу заесть чем-то
+                      вкусным. Это, конечно, не самая здоровая стратегия, но в
+                      ряде ситуаций можно считать ее вполне рабочей. Особенно,
+                      когда внутренний ресурс на нуле, а поддерживающее окружение
+                      не в доступе.
+                    </p>
+                  </li>
+                </ul>
+              </section>
+
+              <figure class="article__figure">
+                <img
+                  class="article__figure-img"
+                  src="assets/images/full-width.png"
+                  alt="Онтогенез речи отражает групповой эриксоновский гипноз. "
+                  width="690"
+                  height="331"
+                />
+                <figcaption class="article__figure-caption">
+                  Онтогенез речи отражает групповой эриксоновский гипноз.
+                </figcaption>
+              </figure>
+
+              <div class="article__text">
+                <p>
+                  Чем шире доступный вам репертуар реакций и чем более осознанно
+                  вы можете выбирать из него то, что лучше всего подойдет в
+                  каждой конкретной ситуации, тем больше будет ваша устойчивость к
+                  стрессу, депрессии, неопределенности, да и к жизни в целом.
+                </p>
+              </div>
+
+              <div class="article__quote-circle">
+                <p class="article__quote-circle-text">
+                  Мы знаем, что нуждаться в помощи и поддержке в трудные периоды
+                  жизни абсолютно нормально для любого человека, и стремимся
+                  сделать психотерапию безопасной, удобной и доступной каждому
+                </p>
+              </div>
+
+              <div class="article__text">
+                <p>
+                  Одна из ключевых задач психотерапии как раз и заключается в
+                  том, чтобы этот репертуар расширять и обучать человека
+                  пользоваться доступными ему реакциями в той последовательности,
+                  пропорции и объеме, которые подходят именно ему. Без оглядки
+                  на то, «как правильно» или «как у других».
+                </p>
+              </div>
+
+              <div class="article__media-row">
+                <img
+                  class="article__media-row-img"
+                  src="assets/images/inline-01.png"
+                  alt="Кто-то в очках"
+                  width="282"
+                  height="380"
+                />
+                <div class="article__text">
+                  <p>
+                    Чем шире доступный вам репертуар реакций и чем более
+                    осознанно вы можете выбирать из него то, что лучше всего
+                    подойдет в каждой конкретной ситуации, тем больше будет ваша
+                    устойчивость к стрессу, депрессии, неопределенности, да и к
+                    жизни в целом.
+                  </p>
+                  <p>А еще порой можно разрешить себе тревогу заесть чем-то вкусным.</p>
+                </div>
+              </div>
+
+              <div class="article__text">
+                <p>
+                  Чем шире доступный вам репертуар реакций и чем более осознанно
+                  вы можете выбирать из него то, что лучше всего подойдет в каждой
+                  конкретной ситуации, тем больше будет ваша устойчивость к
+                  стрессу, депрессии, неопределенности, да и к жизни в целом.
+                </p>
+              </div>
+
+              <aside class="article__exercise article__exercise--1">
+                <h3 class="article__exercise-title">Упражнение #1</h3>
+                <p class="article__exercise-text">
+                  Нужно последовательно напрягать и расслаблять каждую мышцу в
+                  теле на несколько секунд. Напрягать стоит довольно сильно,
+                  чтобы потом отчетливее ощущать расслабляющий эффект. Начать
+                  можно с пальцев ног и постепенно подниматься вверх. Смысл в том,
+                  чтобы через напряжение дать стрессу выход, а затем вновь
+                  привести себя в спокойное состояние через расслабление
+                </p>
+              </aside>
+
+              <section class="article__section" id="section-2">
+                <h2 class="article__subtitle">
+                  Что еще можно делать с тревогой?
+                </h2>
+                <ul class="article__list">
+                  <li class="article__list-item">
+                    <img
+                      class="article__list-icon"
+                      src="assets/images/list-marker.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      aria-hidden="true"
+                    />
+                    <p>
+                      Управлять ей через что-то внешнее: включать музыку,
+                      которая создает другое настроение, сесть за работу с
+                      цифрами, которая быстренько активизирует другие участки
+                      мозга, читать блоги, которые вас успокаивают и отвлекают.
+                    </p>
+                  </li>
+                  <li class="article__list-item">
+                    <img
+                      class="article__list-icon"
+                      src="assets/images/list-marker.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      aria-hidden="true"
+                    />
+                    <p>
+                      А еще порой можно разрешить себе тревогу заесть чем-то
+                      вкусным. Это, конечно, не самая здоровая стратегия, но в
+                      ряде ситуаций можно считать ее вполне рабочей. Особенно,
+                      когда внутренний ресурс на нуле, а поддерживающее окружение
+                      не в доступе.
+                    </p>
+                  </li>
+                </ul>
+              </section>
+
+              <section class="article__section" id="section-3">
+                <div class="article__media-row">
+                  <img
+                    class="article__media-row-img article__media-row-img--small"
+                    src="assets/images/inline-02.png"
+                    alt="руки"
+                    width="281"
+                    height="174"
+                  />
+                  <div class="article__text article__text--single">
+                    <p>
+                      Чем шире доступный вам репертуар реакций и чем более
+                      осознанно вы можете выбирать из него то, что лучше всего
+                      подойдет в каждой конкретной ситуации, тем больше будет ваша
+                      устойчивость к стрессу.
+                    </p>
+                  </div>
+                </div>
+              </section>
+
+              <div class="article__text">
+                <p>
+                  Чем шире доступный вам репертуар реакций и чем более осознанно
+                  вы можете выбирать из него то, что лучше всего подойдет в каждой
+                  конкретной ситуации, тем больше будет ваша устойчивость к
+                  стрессу, депрессии, неопределенности, да и к жизни в целом.
+                </p>
+              </div>
+
+              <aside class="article__exercise article__exercise--2">
+                <h3 class="article__exercise-title">Упражнение #2</h3>
+                <p class="article__exercise-text">
+                  Нужно последовательно напрягать и расслаблять каждую мышцу в
+                  теле на несколько секунд. Напрягать стоит довольно сильно,
+                  чтобы потом отчетливее ощущать расслабляющий эффект. Начать
+                  можно с пальцев ног и постепенно подниматься вверх. Смысл в том,
+                  чтобы через напряжение дать стрессу выход, а затем вновь
+                  привести себя в спокойное состояние через расслабление
+                </p>
+              </aside>
+
+              <div class="article__media-columns">
+                <div class="article__media-column">
+                  <img
+                    class="article__media-column-img"
+                    src="assets/images/column-01.png"
+                    alt="Стул и книги"
+                    width="333"
+                    height="235"
+                  />
+                  <p class="article__text">
+                    Чем шире доступный вам репертуар реакций и чем более
+                    осознанно вы можете выбирать из него то, что лучше всего
+                    подойдет в каждой конкретной ситуации, тем больше будет ваша
+                    устойчивость к стрессу, депрессии, неопределенности, да и к
+                    жизни в целом.
+                  </p>
+                </div>
+                <div class="article__media-column">
+                  <img
+                    class="article__media-column-img"
+                    src="assets/images/column-02.png"
+                    alt="Закат"
+                    width="333"
+                    height="235"
+                  />
+                  <p class="article__text">
+                    Чем шире доступный вам репертуар реакций и чем более
+                    осознанно вы можете выбирать из него то, что лучше всего
+                    подойдет в каждой конкретной ситуации, тем больше будет ваша
+                    устойчивость к стрессу, депрессии, неопределенности, да и к
+                    жизни в целом.
+                  </p>
+                </div>
+              </div>
+
+              <div class="article__divider" aria-hidden="true">
+                <img src="assets/images/divider.svg" alt="" width="179" height="32" />
+              </div>
+
+              <div class="article__text">
+                <p>
+                  Одна из ключевых задач психотерапии как раз и заключается в
+                  том, чтобы этот репертуар расширять и обучать человека
+                  пользоваться доступными ему реакциями в той последовательности,
+                  пропорции и объеме, которые подходят именно ему. Без оглядки
+                  на то, «как правильно» или «как у других».
+                </p>
+              </div>
+
+              <aside class="article__exercise article__exercise--3">
+                <h3 class="article__exercise-title">Упражнение #1</h3>
+                <p class="article__exercise-text">
+                  Нужно последовательно напрягать и расслаблять каждую мышцу в
+                  теле на несколько секунд. Напрягать стоит довольно сильно,
+                  чтобы потом отчетливее ощущать расслабляющий эффект. Начать
+                  можно с пальцев ног и постепенно подниматься вверх. Смысл в том,
+                  чтобы через напряжение дать стрессу выход, а затем вновь
+                  привести себя в спокойное состояние через расслабление
+                </p>
+              </aside>
+
+              <ul class="article__tags" aria-label="Теги статьи">
+                <li class="article__tags-row">
+                  <a class="article__tag" href="#">Self</a>
+                  <span class="article__tag-sep" aria-hidden="true">·</span>
+                  <a class="article__tag" href="#">Самооценка и самопринятие</a>
+                  <span class="article__tag-sep" aria-hidden="true">·</span>
+                  <a class="article__tag" href="#">Самооценка и самопринятие</a>
+                  <span class="article__tag-sep" aria-hidden="true">·</span>
+                  <a class="article__tag" href="#">Упражнения</a>
+                </li>
+                <li class="article__tags-row">
+                  <a class="article__tag" href="#">Чувства и эмоции</a>
+                  <span class="article__tag-sep" aria-hidden="true">·</span>
+                  <a class="article__tag" href="#">Самооценка и самопринятие</a>
+                  <span class="article__tag-sep" aria-hidden="true">·</span>
+                  <a class="article__tag" href="#">Тревога</a>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <aside class="article__aside" aria-label="Дополнительные материалы">
+            <section class="sidebar-card sidebar-card--promo">
+              <div class="sidebar-card__illustration">
+                <img
+                  src="assets/images/promo-illustration.png"
+                  alt=""
+                  width="257"
+                  height="206"
+                />
+              </div>
+              <h2 class="sidebar-card__title">
+                Загружаем<br />свободные окошки
+              </h2>
+              <p class="sidebar-card__text">
+                Все в порядке, сейчас мы перенаправим вас в сервис записи Qlick,
+                через который удобно выбрать дату, время встречи и оплатить её
+              </p>
+              <button class="sidebar-card__btn" type="button">Подробнее</button>
+            </section>
+
+            <section class="sidebar-card sidebar-card--psychologist">
+              <div class="sidebar-card__badges">
+                <span class="sidebar-card__badge">
+                  <span class="sidebar-card__badge-icon" aria-hidden="true">📝</span>
+                  <span class="sidebar-card__badge-label">Переписка</span>
+                </span>
+                <span class="sidebar-card__badge">
+                  <span class="sidebar-card__badge-icon" aria-hidden="true">📹</span>
+                  <span class="sidebar-card__badge-label">Видео</span>
+                </span>
+              </div>
+              <img
+                class="sidebar-card__avatar"
+                src="assets/images/psychologist.png"
+                alt="Психолог Лилия"
+                width="120"
+                height="120"
+              />
+              <div class="sidebar-card__profile">
+                <p class="sidebar-card__name">Лилия</p>
+                <p class="sidebar-card__role">Психолог</p>
+                <p class="sidebar-card__stats">
+                  <span>Опыт 6 лет</span>
+                  <span class="sidebar-card__stats-dot" aria-hidden="true"></span>
+                  <span>43 года</span>
+                </p>
+              </div>
+              <div class="sidebar-card__divider" role="separator"></div>
+              <h3 class="sidebar-card__subtitle">С чем работает психолог</h3>
+              <ul class="sidebar-card__skills">
+                <li>Тревога, тревожности</li>
+                <li>Подавленность</li>
+                <li>Тревога и панические атаки</li>
+              </ul>
+              <button class="sidebar-card__btn" type="button">Подробнее</button>
+            </section>
+
+            <section class="sidebar-card sidebar-card--gift">
+              <h2 class="sidebar-card__gift-title">
+                Дарите<br />
+                заботу
+              </h2>
+              <img
+                class="sidebar-card__gift-img"
+                src="assets/images/gift-card.png"
+                alt=""
+                width="282"
+                height="230"
+              />
+            </section>
+
+            <section class="sidebar-card sidebar-card--sessions">
+              <h2 class="sidebar-card__sessions-title">
+                <span class="sidebar-card__sessions-num">8</span>
+                <span class="sidebar-card__sessions-label">Видео сессий</span>
+              </h2>
+              <p class="sidebar-card__text">
+                Проработать небольшие проблемы и продвинуться<br />
+                в решении сложных запросов
+              </p>
+              <p class="sidebar-card__price">18 500 ₽</p>
+              <button class="sidebar-card__btn sidebar-card__btn--buy" type="button">
+                Купить
+              </button>
+            </section>
+          </aside>
+        </div>
+      </div>
+
+      <section class="article-cta" aria-labelledby="article-cta-title">
+        <div class="article-cta__bg" aria-hidden="true">
+          <img
+            class="article-cta__bg-img"
+            src="assets/images/cta-bg.svg"
+            alt=""
+            width="1440"
+            height="672"
+          />
+        </div>
+        <div class="article-cta__inner container">
+          <div class="article-cta__content">
+            <div class="article-cta__copy">
+              <h2 class="article-cta__title" id="article-cta-title">
+                Откликается<br />
+                проблема?
+              </h2>
+              <p class="article-cta__text">
+                Поможем подобрать специалиста<br />
+                по работе с подобным запросом
+              </p>
+            </div>
+            <button class="article-cta__btn" type="button">Подобрать психолога</button>
+          </div>
+          <div class="article-cta__visual" aria-hidden="true">
+            <img
+              class="article-cta__img"
+              src="assets/images/cta-illustration.png"
+              alt=""
+            />
+          </div>
+        </div>
+        <span class="article-cta__circle" aria-hidden="true"></span>
+      </section>
+      <div class="article-page__round" aria-hidden="true">
+        <img
+          class="article-page__round-img"
+          src="assets/images/page_round.svg"
+          alt=""
+          width="218"
+          height="606"
+        />
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner container">
+        <div class="footer__top">
+          <nav class="footer__nav" aria-label="Навигация в подвале">
+            <ul class="footer__column">
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">О нас</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Тарифы</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Для бизнеса</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Психологам</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">FAQ</a>
+              </li>
+            </ul>
+            <ul class="footer__column">
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="../">Блог</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Вебинары</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Подскаст</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Сертификат</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Контакты</a>
+              </li>
+            </ul>
+          </nav>
+
+          <section class="footer__subscribe" aria-labelledby="subscribe-title">
+            <h2 class="footer__subscribe-title" id="subscribe-title">
+              Одно письмо в неделю со свежими новостями и акциями
+            </h2>
+            <form class="footer__form" action="#" method="post">
+              <label class="visually-hidden" for="subscribe-email">Ваш e-mail</label>
+              <input
+                class="footer__input"
+                id="subscribe-email"
+                type="email"
+                name="email"
+                placeholder="Ваш e-mail"
+                autocomplete="email"
+                required
+              />
+              <button
+                class="footer__submit"
+                type="submit"
+                aria-label="Подписаться на рассылку"
+              >
+                <img
+                  src="../assets/icons/send.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+                />
+              </button>
+            </form>
+            <p class="footer__legal">
+              Подписываясь, я соглашаюсь на обработку персональных данных в
+              соответствии с ФЗ РФ № 152-ФЗ «О персональных данных», а также с
+              Политикой конфиденциальности
+            </p>
+          </section>
+
+          <aside class="footer__aside" aria-label="Партнёр и социальные сети">
+            <img
+              class="footer__skolkovo"
+              src="../assets/icons/skolkovo.svg"
+              alt="Участник Сколково"
+              width="221"
+              height="50"
+            />
+            <ul class="footer__social" aria-label="Социальные сети">
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="#" aria-label="ВКонтакте">
+                  <span class="footer__social-icon-wrapper">
+                    <img
+                      src="../assets/icons/vk.svg"
+                      alt=""
+                      width="20"
+                      height="12"
+                      aria-hidden="true"
+                    />
+                  </span>
+                </a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="#" aria-label="Telegram">
+                  <span class="footer__social-icon-wrapper">
+                    <img
+                      src="../assets/icons/tg.svg"
+                      alt=""
+                      width="16"
+                      height="14"
+                      aria-hidden="true"
+                    />
+                  </span>
+                </a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="#" aria-label="Twitter">
+                  <span class="footer__social-icon-wrapper">
+                    <img
+                      src="../assets/icons/twitter.svg"
+                      alt=""
+                      width="18"
+                      height="18"
+                      aria-hidden="true"
+                    />
+                  </span>
+                </a>
+              </li>
+              <li class="footer__social-item">
+                <a class="footer__social-link" href="#" aria-label="Дзен">
+                  <img
+                    src="../assets/icons/zen.svg"
+                    alt=""
+                    width="32"
+                    height="32"
+                    aria-hidden="true"
+                  />
+                </a>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">©Youtalk, 2018 – 2022</p>
+          <a class="footer__bottom-link" href="#">Юридические документы</a>
+          <a class="footer__bottom-link" href="#">Способы оплаты</a>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/js/header.js" defer></script>
+  </body>
+</html>
